@@ -1,0 +1,7 @@
+SELECT TOP (1000) [SalesOrderID]
+      ,[SalesOrderDetailID]
+      ,[ProductID]
+      ,[OrderQty]
+      ,[UnitPrice]
+      ,[LineTotal]
+  FROM [AdventureWorks2019].[dbo].[vw_FactSales]

@@ -1,0 +1,50 @@
+🔹 OPTION ACCEPTABLE (⭐⭐⭐) — Import direct des tables nettoyées
+
+ je n’as pas encore créé de datamart :
+
+👉 j'importes UNIQUEMENT :
+
+Les tables que je nettoyées
+
+celles strictement nécessaires aux relations
+
+Exemple concret (de ce que je dois importer)
+📊 VENTES
+
+Sales.SalesOrderHeader 
+
+Sales.SalesOrderDetail
+
+Sales.Customer
+
+Sales.SalesTerritory
+
+📦 PRODUITS
+
+Production.Product
+
+Production.ProductCategory
+
+Production.ProductSubcategory
+
+🛒 ACHATS
+
+Purchasing.PurchaseOrderHeader
+
+Purchasing.PurchaseOrderDetail
+
+Purchasing.Vendor
+
+👥 RH
+
+HumanResources.Employee
+
+HumanResources.Department
+
+HumanResources.Shift
+
+➕ INDISPENSABLE
+
+Person.Person (nom/prénom clients & employés)
+
+DimDate (si créée en SQL)
